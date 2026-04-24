@@ -1,0 +1,20 @@
+0 ICSigma100In1 O_C0_A0_P1_out Link3 O_C0_A0_P2_out Link4
+1 DCInpAlg1 O_C101_A0_P1_out Link1
+2 DCInpAlg4 O_C346_A0_P1_out Link2
+3 RegReadAlgADCIn1 O_C11_A0_P1_out Link16
+4 RegReadAlgADCIn2 O_C13_A0_P1_out Link15
+5 RegReadAlgADCIn3 O_C15_A0_P1_out Link14
+6 RegReadAlgADCIn4 O_C17_A0_P1_out Link18
+7 MultCtrlMixer1940Alg2 I_C23_A0_P2_in Link3 I_C23_A0_P3_in Link4 O_C23_A0_P1_out Link5
+8 MultAlg1 I_C103_A0_P1_in Link18 I_C103_A0_P2_in Link1 O_C103_A0_P3_out Link6
+9 MultAlg4 I_C342_A0_P1_in Link18 I_C342_A0_P2_in Link2 O_C342_A0_P3_out Link7
+10 ExtSWGainDB2 I_C638_A0_P1_in Link16 I_C638_A0_P2_in Link5 O_C638_A0_P3_out Link17
+11 ExtSWGainDB3 I_C82_A0_P1_in Link14 I_C82_A0_P2_in Link17 O_C82_A0_P3_out Link0
+12 ExtSWGainDB1 I_C96_A0_P1_in Link15 I_C96_A0_P2_in Link17 O_C96_A0_P3_out Link13
+13 ParamToneIndexwStepAlgFix4 I_C328_A0_P1_in Link7 I_C328_A0_P2_in Link0 O_C328_A0_P3_out Link8
+14 EQ1940Single1 I_C68_A0_P1_in Link13 O_C68_A0_P2_out Link12
+15 ParamToneIndexwStepAlgFix1 I_C97_A0_P1_in Link6 I_C97_A0_P2_in Link12 O_C97_A0_P3_out Link10
+16 ICSigma100Out3 I_C430_A0_P1_in Link8
+17 NthOrderDouble1 I_C59_A0_P1_in Link10 O_C59_A0_P2_out Link11
+18 MonoNoPostGain3dBFix1 I_C52_A0_P1_in Link11 O_C52_A0_P2_out Link9
+19 ICSigma100Out2 I_C84_A0_P1_in Link9
