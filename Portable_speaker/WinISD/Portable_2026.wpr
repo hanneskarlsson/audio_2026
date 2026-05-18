@@ -2,12 +2,12 @@
 Description=Portable speaker, will be MONO with one tweeter. Crossover at around 2500 Hz
 Creator=crossover
 CreateDate=20260324
-ModifyDate=20260326
+ModifyDate=20260517
 
 [Driver]
 Brand=Dayton Audio
 Model=DS175-8
-Manufacturer=Dayton Audio
+Manufacturer=DaytonAudio
 ProvidedBy=Hannes Karlsson
 Comment=
 DateAdded=20260324
@@ -69,8 +69,8 @@ Ff=0
 Qlf=10
 Qaf=100
 Qpf=100
-Vr=0,0058
-Fr=50
+Vr=0,0061
+Fr=60
 Qlr=10
 Qar=100
 Qpr=100
@@ -110,12 +110,12 @@ crosscalc=1
 [VentRear]
 Num=1
 Shape=1
-Fb=50
-Vb=0,0058
+Fb=60
+Vb=0,0061
 dia1=0,042
 dia2=0,01
 carea=0,0013854423602331
-len=0,255133290649398
+len=0,158018327614584
 endcorrection=0,732
 crosscalc=1
 
@@ -137,14 +137,16 @@ Width=1
 
 [SignalSource]
 Rg=0,1
-P=24,8
+P=24,8438596491228
 
 [Filters]
-Count=2
+Count=3
 filter0type=4
-filter0params=0;1;7,0000000000000000E+001;1,0000000000000000E+000;1,0000000000000000E+000
+filter0params=0;1;6,0000000000000000E+001;1,0000000000000000E+000;-1,0000000000000000E+000
 filter1type=1
-filter1params=0;1;8;4,0000000000000000E+001;6,9999999999999996E-001
+filter1params=0;1;8;4,4000000000000000E+001;6,9999999999999996E-001
+filter2type=4
+filter2params=0;1;5,5000000000000000E+001;2,0000000000000000E+000;4,0000000000000000E+000
 
 [SimulatorOptions]
 VCInd=0
