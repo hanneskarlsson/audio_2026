@@ -1,0 +1,10 @@
+0 ICSigma100In1 O_C0_A0_P1_out Link3 O_C0_A0_P2_out Link4
+1 SingleCtrlMixerSLEW2 I_C180_A0_P2_in Link3 I_C180_A0_P3_in Link4 O_C180_A0_P1_out Link5
+2 limiterAlg1 I_C201_A0_P1_in Link5 O_C201_A0_P2_out Link9
+3 EQ1940Single3 I_C148_A0_P1_in Link9 O_C148_A0_P2_out Link1
+4 CrossoverFilter2WayAlgDP1 I_C72_A0_P1_in Link1 O_C72_A0_P2_out Link2 O_C72_A0_P3_out Link0
+5 Gain1940AlgNS2 I_C141_A0_P1_in Link0 O_C141_A0_P2_out Link6
+6 NthOrderDouble1 I_C388_A0_P1_in Link2 O_C388_A0_P2_out Link8
+7 ICSigma100Out1 I_C33_A0_P1_in Link6
+8 BassBAlg1 I_C221_A0_P1_in Link8 O_C221_A0_P2_out Link7
+9 ICSigma100Out3 I_C13_A0_P1_in Link7

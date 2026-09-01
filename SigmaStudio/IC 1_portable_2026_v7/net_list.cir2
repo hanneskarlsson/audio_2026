@@ -1,0 +1,17 @@
+0 ICSigma100In1 O_C25_A0_P1_out Link6 O_C25_A0_P2_out Link4
+1 DCInpAlg1 O_C188_A0_P1_out Link10
+2 CountAlg1 O_C32_A0_P1_out Link9
+3 DCInpAlg2 O_C89_A0_P1_out Link11
+4 DCInpAlg3 O_C91_A0_P1_out Link12
+5 SingleCtrlMixerSLEW1 I_C61_A0_P2_in Link6 I_C61_A0_P3_in Link4 O_C61_A0_P1_out Link7
+6 CondAlg21 I_C80_A0_P1_in Link9 I_C80_A0_P2_in Link10 I_C80_A0_P3_in Link11 I_C80_A0_P4_in Link12 O_C80_A0_P5_out Link13
+7 limiterAlg1 I_C72_A0_P1_in Link7 O_C72_A0_P2_out Link14
+8 GPOAlg1 I_C103_A0_P1_in Link13
+9 EQ1940Single1 I_C55_A0_P1_in Link14 O_C55_A0_P2_out Link5
+10 SingleBandLevelDetwOutDisplay2ndGen1 I_C0_A0_P1_in Link14
+11 CrossoverFilter2WayAlgDP1 I_C40_A0_P1_in Link5 O_C40_A0_P2_out Link2 O_C40_A0_P3_out Link1
+12 Gain1940AlgNS1 I_C52_A0_P1_in Link1 O_C52_A0_P2_out Link0
+13 NthOrderDouble1 I_C58_A0_P1_in Link2 O_C58_A0_P2_out Link8
+14 ICSigma100Out2 I_C48_A0_P1_in Link0
+15 BassBAlg1 I_C82_A0_P1_in Link8 O_C82_A0_P2_out Link3
+16 ICSigma100Out1 I_C46_A0_P1_in Link3

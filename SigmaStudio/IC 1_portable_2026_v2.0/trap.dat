@@ -1,0 +1,13 @@
+Instance  11 Signal SevenBandLevelDet3rta0_out trap value 242 register mult_out
+Instance  11 Signal SevenBandLevelDet3rta1_out trap value 284 register mult_out
+Instance  11 Signal SevenBandLevelDet3rta2_out trap value 326 register mult_out
+Instance  11 Signal SevenBandLevelDet3rta3_out trap value 368 register mult_out
+Instance  11 Signal SevenBandLevelDet3rta4_out trap value 410 register mult_out
+Instance  11 Signal SevenBandLevelDet3rta5_out trap value 452 register mult_out
+Instance  11 Signal SevenBandLevelDet3rta6_out trap value 494 register mult_out
+Instance  12 Signal SingleBandLevelDetwOutDisplay2ndGen1X trap value 511 register 
+Instance  12 Signal SingleBandLevelDetwOutDisplay2ndGen1LinX trap value 516 register 
+Instance  12 Signal SingleBandLevelDetwOutDisplay2ndGen1LinX_4 trap value 517 register 
+Instance  12 Signal SingleBandLevelDetwOutDisplay2ndGen1LinX_lo trap value 519 register 
+Instance  12 Signal SingleBandLevelDetwOutDisplay2ndGen1X_4 trap value 520 register 
+Instance  12 Signal SingleBandLevelDetwOutDisplay2ndGen1X_lo trap value 521 register 

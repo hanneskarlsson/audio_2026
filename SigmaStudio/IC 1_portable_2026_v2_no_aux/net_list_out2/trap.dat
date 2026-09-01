@@ -1,0 +1,7 @@
+Instance  4 Signal RealTimeDisplay1_ReadBackAlg1 trap value 40 register MAC_out
+Instance  6 Signal SingleBandLevelDet3single_out trap value 83 register mult_out
+Instance  7 Signal SingleBandLevelDet4single_out trap value 116 register mult_out
+Instance  9 Signal SingleBandLevelDet6single_out trap value 206 register mult_out
+Instance  14 Signal SingleBandLevelDet5single_out trap value 378 register mult_out
+Instance  15 Signal SingleBandLevelDet2single_out trap value 411 register mult_out
+Instance  17 Signal SingleBandLevelDet1single_out trap value 510 register mult_out

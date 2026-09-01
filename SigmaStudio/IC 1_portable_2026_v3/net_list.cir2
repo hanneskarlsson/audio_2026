@@ -1,0 +1,14 @@
+0 ICSigma100In1 O_C165_A0_P1_out Link3 O_C165_A0_P2_out Link4
+1 SingleCtrlMixerSLEW2 I_C243_A0_P2_in Link3 I_C243_A0_P3_in Link4 O_C243_A0_P1_out Link9
+2 SingleBandLevelDet4 I_C194_A0_P1_in Link9
+3 CrossoverFilter2WayAlgDP1 I_C72_A0_P1_in Link9 O_C72_A0_P2_out Link11 O_C72_A0_P3_out Link0
+4 Gain1940AlgNS2 I_C141_A0_P1_in Link0 O_C141_A0_P2_out Link7
+5 NthOrderDouble1 I_C388_A0_P1_in Link11 O_C388_A0_P2_out Link6
+6 MuteSWSlewAlg1 I_C571_A0_P1_in Link7 O_C571_A0_P2_out Link2
+7 SingleBandLevelDet5 I_C127_A0_P1_in Link7
+8 EQ1940Single1 I_C114_A0_P1_in Link6 O_C114_A0_P2_out Link5
+9 monoMuxSwSlew1 I_C104_A0_P2_in Link5 I_C104_A0_P3_in Link11 O_C104_A0_P1_out Link10
+10 ICSigma100Out1 I_C33_A0_P1_in Link2
+11 AdderAlg4 I_C516_A0_P2_in Link10 I_C516_A0_P3_in Link7 O_C516_A0_P1_out Link8
+12 MuteSWSlewAlg2 I_C574_A0_P1_in Link10 O_C574_A0_P2_out Link1
+13 ICSigma100Out3 I_C13_A0_P1_in Link1

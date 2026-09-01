@@ -1,0 +1,4 @@
+Instance  4 Signal SingleBandLevelDet6single_out trap value 55 register mult_out
+Instance  11 Signal SingleBandLevelDet5single_out trap value 363 register mult_out
+Instance  13 Signal SingleBandLevelDet2single_out trap value 409 register mult_out
+Instance  16 Signal SingleBandLevelDet1single_out trap value 448 register mult_out

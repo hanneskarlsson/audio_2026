@@ -1,0 +1,10 @@
+Instance  5 Signal SevenBandLevelDet1rta0_out trap value 86 register mult_out
+Instance  5 Signal SevenBandLevelDet1rta1_out trap value 128 register mult_out
+Instance  5 Signal SevenBandLevelDet1rta2_out trap value 170 register mult_out
+Instance  5 Signal SevenBandLevelDet1rta3_out trap value 212 register mult_out
+Instance  5 Signal SevenBandLevelDet1rta4_out trap value 254 register mult_out
+Instance  5 Signal SevenBandLevelDet1rta5_out trap value 296 register mult_out
+Instance  5 Signal SevenBandLevelDet1rta6_out trap value 338 register mult_out
+Instance  12 Signal SingleBandLevelDet5single_out trap value 647 register mult_out
+Instance  14 Signal SingleBandLevelDet2single_out trap value 693 register mult_out
+Instance  17 Signal SingleBandLevelDet1single_out trap value 732 register mult_out
